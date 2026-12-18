@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="enquiry-api" content="https://fieldform-architecture-demo.aurora-coin-2707.chatgpt.site">
+<meta name="theme-color" content="#f6f4ed"><meta name="description" content="An original architectural studio website concept with a working project enquiry flow, designed by xTHS Studio.">
+<title>Fieldform — Architecture & Interiors</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar wrap">
+<a href="#main" class="wordmark" aria-label="Fieldform Studio home">fieldform<span>.</span></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span class="menu-mark" aria-hidden="true"></span></button>
+<nav id="navigation" aria-label="Main navigation">
+<a href="#work">Work</a><a href="#studio">Studio</a><a href="#process">Approach</a><a href="#enquiry" class="nav-contact">Discuss your project</a>
+</nav>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hero-title">
+<div class="hero-heading"><h1 id="hero-title">A quieter way<br>to inhabit.</h1><div class="hero-intro"><p>Architecture and interiors shaped by the land, the light and the way you live.</p><a href="#work" class="text-link">Explore our work <span aria-hidden="true"></span></a></div></div>
+<figure class="hero-photo"><img src="courtyard.webp" alt="Low stone and timber courtyard house among olive trees and dry grasses in evening light" width="1536" height="1024"><figcaption><span>Courtyard House <i>—</i> Concept study</span><span>Architecture & interiors</span></figcaption></figure>
+</section>
+<section class="studio wrap section-space" id="studio">
+<div class="section-label">The studio</div><div class="studio-copy"><h2>Good spaces begin with the things that are already there.</h2><p>We design homes and small places of retreat with an emphasis on natural materials, considered proportions and a meaningful connection to their surroundings.</p><p>From the first sketch to the smallest detail, the aim is the same: a place that feels unmistakably yours.</p></div>
+</section>
+<section id="work" class="work wrap section-space">
+<div class="work-top"><h2>A study in<br>living well.</h2><p>Courtyard House<br><span class="muted">Residential concept / exterior & interior</span></p></div>
+<div class="work-grid"><figure><img loading="lazy" src="interior.webp" alt="Warm plaster and timber living room with soft natural light and a view into an olive courtyard" width="1536" height="1024"><figcaption>Inside, the garden becomes part of everyday life.</figcaption></figure><aside class="work-note"><span class="section-label">Design intent</span><h3>Let the landscape in.</h3><p>Recessed glazing softens the afternoon sun. Timber and stone age naturally. The courtyard gives the house an intimate centre.</p><a href="#enquiry" class="text-link">Start a conversation <span aria-hidden="true"></span></a></aside></div>
+</section>
+<section class="services">
+<div class="wrap section-space"><div class="section-label">What we do</div><div class="service-content"><h2>Made for the<br>way you live.</h2><div class="service-list"><article><h3>Architecture</h3><p>New homes, considered extensions and adaptive reuse, from concept to detailed design.</p></article><article><h3>Interiors</h3><p>Material palettes, spatial planning and furniture that feel part of the architecture.</p></article><article><h3>Site studies</h3><p>Early exploration of a site's potential, constraints and design possibilities.</p></article></div></div></div>
+</section>
+<section id="process" class="process wrap section-space"><div class="section-label">Our approach</div><div class="process-main"><h2>Start with a conversation.</h2><div class="steps"><article><h3>Listen</h3><p>Understand your routines, your site and what matters most.</p></article><article><h3>Explore</h3><p>Develop a clear design direction with sketches and material studies.</p></article><article><h3>Refine</h3><p>Work through the details together, with the project brief always in view.</p></article></div></div></section>
+<section class="materials wrap section-space"><div class="material-image" role="img" aria-label="Detail of natural stone and timber on the courtyard house"></div><div><div class="section-label">Material & light</div><h2>Less, but with intention.</h2><p>Stone, timber and plaster. Materials chosen for their texture, longevity and the beautiful changes that come with time.</p></div></section>
+<section class="faq wrap section-space"><h2>Before we begin.</h2><div class="questions"><details><summary>What should I know before contacting a studio?</summary><p>Where your project is located, what you hope to change or build, and a rough idea of your schedule and budget are a helpful starting point.</p></details><details><summary>Can I begin without a fixed brief?</summary><p>Yes. The early design phase is an opportunity to understand the site and clarify which options are right for you.</p></details><details><summary>Is this a real architectural practice?</summary><p>No. Fieldform is a fictional demonstration created by xTHS Studio. The images illustrate an original concept; no architectural services are being sold.</p></details></div></section>
+<section id="enquiry" class="enquiry"><div class="wrap section-space enquiry-layout"><div><div class="section-label">Project enquiry</div><h2>Tell us about<br>your place.</h2><p>Fieldform is a fictional portfolio project. Try the enquiry flow or ask xTHS Studio to create a website like this. If you send your enquiry, xTHS Studio receives the details you provide.</p></div><form id="project-form"><div class="fields"><label>Your name<input name="name" required autocomplete="name" placeholder="Alex Morgan"></label><label>Email address<input name="email" type="email" required autocomplete="email" placeholder="alex@example.com"></label></div><label>Project type<select name="type" required><option value="">Choose one</option><option>New home</option><option>Renovation or extension</option><option>Interior design</option><option>Site study</option><option>A website like this (xTHS Studio)</option></select></label><label>Location<input name="location" required placeholder="City or region"></label><label>Tell us a little about your idea<textarea name="brief" required rows="4" placeholder="Your vision, priorities or timeline"></textarea></label><label class="honeypot" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label><button class="primary" type="submit">Preview enquiry</button><p class="form-note" id="form-status" role="status"></p></form></div></section>
+</main>
+<footer class="wrap footer"><a class="wordmark" href="#main">fieldform<span>.</span></a><p>Fictional studio concept · Designed & developed by <a href="https://github.com/xTHs" target="_blank" rel="noopener noreferrer">xTHS Studio</a>.</p><a href="#main">Back to top</a></footer>
+<dialog id="enquiry-preview" aria-labelledby="preview-title"><div class="dialog-top"><h2 id="preview-title">Your enquiry</h2><button type="button" class="close" id="close-preview" aria-label="Close preview">×</button></div><p>Review your details before sending. Fieldform is a fictional concept; xTHS Studio receives this enquiry. Please do not include sensitive information.</p><dl id="enquiry-details"></dl><div class="dialog-actions"><button class="primary" id="send-enquiry" type="button">Send enquiry to xTHS Studio</button><button class="secondary" id="download-enquiry" type="button">Save as text instead</button></div><p id="send-status" class="form-note" role="status"></p></dialog>
+</body></html>
